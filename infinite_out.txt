@@ -1,0 +1,15 @@
+Filling a table of size 5 (linear probing):
+  inserted key 0 at index 0
+  inserted key 5 at index 1
+  inserted key 10 at index 2
+  inserted key 15 at index 3
+  inserted key 20 at index 4
+
+Table is now full (5/5). Inserting key 25:
+  step 1: index 0 occupied by key 0 -> next
+  step 2: index 1 occupied by key 5 -> next
+  step 3: index 2 occupied by key 10 -> next
+  step 4: index 3 occupied by key 15 -> next
+  step 5: index 4 occupied by key 20 -> next
+  step 1000: index 4 occupied by key 20 -> next
+  ... [aborted after 100000 probes; still full] 
